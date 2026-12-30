@@ -16,7 +16,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/lines-light.b55948b2.svg"><img src="assets/lines-dark.f794a4b6.svg" width="100%" alt="Languages by share of code"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/timetable-light.6ca54c4b.svg"><img src="assets/timetable-dark.1d5008ac.svg" width="100%" alt="Contribution timetable for the last 26 weeks"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/timetable-light.3651c278.svg"><img src="assets/timetable-dark.42bc8e13.svg" width="100%" alt="Contribution timetable for the last 26 weeks"></picture>
 
 <!--metro:end-->
 
