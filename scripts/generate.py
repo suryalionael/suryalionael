@@ -17,7 +17,14 @@ from xml.sax.saxutils import escape
 # ----------------------------------------------------------------- settings
 USER = os.environ.get("METRO_USER", "suryalionael")
 ROLE = "Data Science & Analytics student."   # first half of the tagline
-FEATURED = []        # repo names to feature; empty = your pinned repos
+# Stations, in order: repo name -> card text (about 100 characters fit; "" = the
+# repo's own description). Leave the whole thing empty to use your pinned repos.
+FEATURED = {
+    "co-op-radar-canada": "Tracks Canadian co-op postings daily, with the term, duration and province pulled out.",
+    "ttc-delay-pulse": "When and why your TTC line, station or bus route runs late, from Toronto open data.",
+    "idx-stock-scanner-agent": "Scans about 830 Indonesian stocks a day and scores every past signal, losses included.",
+    "fraudlens": "Scores transactions for fraud risk and explains each score with SHAP. FastAPI + PostgreSQL.",
+}
 MAX_STATIONS = 4     # keep it even, the cards sit two per row
 SKIP = {USER}        # repos left off the map
 
@@ -56,6 +63,7 @@ query($login:String!){ user(login:$login){
     totalCount
     nodes{name description url isFork isArchived stargazerCount forkCount
           primaryLanguage{name color}
+          defaultBranchRef{target{... on Commit{history(first:30){nodes{committedDate author{name}}}}}}
           languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}
   contributionsCollection{contributionCalendar{totalContributions
     weeks{contributionDays{date contributionCount}}}}
@@ -87,6 +95,13 @@ def fetch():
 
 
 # ------------------------------------------------------------------ helpers
+def last_human_commit(repo):
+    """Date of the newest commit not made by a bot, so daily data jobs don't count as work."""
+    ref = repo["defaultBranchRef"]
+    return max((c["committedDate"] for c in ref["target"]["history"]["nodes"]
+                if not c["author"]["name"].endswith("[bot]")), default="") if ref else ""
+
+
 def cut(s, n):
     return s if len(s) <= n else s[: n - 1].rstrip("-_ ") + "…"
 
@@ -373,14 +388,15 @@ def main():
     langs = [(n, color[n], 100 * s / total) for n, s in sorted(size.items(), key=lambda kv: -kv[1])[:5]]
     accent = langs[0][1] if langs else "#3572A5"
 
-    names = FEATURED or [n["name"] for n in user["pinnedItems"]["nodes"]]
+    names = list(FEATURED) or [n["name"] for n in user["pinnedItems"]["nodes"]]
     lookup = {r["name"]: r for r in repos}
     stations = [lookup[n] for n in names if n in lookup and (FEATURED or lookup[n]["description"])]
     stations = (stations or repos)[:MAX_STATIONS]
+    stations = [{**r, "description": FEATURED.get(r["name"]) or r["description"]} for r in stations]
 
     cal = user["contributionsCollection"]["contributionCalendar"]
     days = [d for w in cal["weeks"] for d in w["contributionDays"]]
-    latest = repos[0]["name"] if repos else ""
+    latest = max(repos, key=last_human_commit)["name"] if repos else ""
 
     ASSETS.mkdir(exist_ok=True)
     for old in ASSETS.glob("station-*.svg"):

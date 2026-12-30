@@ -7,11 +7,11 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/interchange-light.svg"><img src="assets/interchange-dark.svg" width="100%" alt="Lionael Surya"></picture>
 
 <p>
-<a href="https://github.com/suryalionael/Lionael-Surya"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-1-light.svg"><img src="assets/station-1-dark.svg" width="49.5%" alt="Lionael-Surya"></picture></a>
-<a href="https://github.com/suryalionael/aspen-os"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-2-light.svg"><img src="assets/station-2-dark.svg" width="49.5%" alt="aspen-os"></picture></a>
+<a href="https://github.com/suryalionael/co-op-radar-canada"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-1-light.svg"><img src="assets/station-1-dark.svg" width="49.5%" alt="co-op-radar-canada"></picture></a>
+<a href="https://github.com/suryalionael/ttc-delay-pulse"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-2-light.svg"><img src="assets/station-2-dark.svg" width="49.5%" alt="ttc-delay-pulse"></picture></a>
 <br>
-<a href="https://github.com/suryalionael/dbt-ecommerce-analytics-mart"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-3-light.svg"><img src="assets/station-3-dark.svg" width="49.5%" alt="dbt-ecommerce-analytics-mart"></picture></a>
-<a href="https://github.com/suryalionael/nutrition-analytics-indonesia"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-4-light.svg"><img src="assets/station-4-dark.svg" width="49.5%" alt="nutrition-analytics-indonesia"></picture></a>
+<a href="https://github.com/suryalionael/idx-stock-scanner-agent"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-3-light.svg"><img src="assets/station-3-dark.svg" width="49.5%" alt="idx-stock-scanner-agent"></picture></a>
+<a href="https://github.com/suryalionael/fraudlens"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-4-light.svg"><img src="assets/station-4-dark.svg" width="49.5%" alt="fraudlens"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/lines-light.svg"><img src="assets/lines-dark.svg" width="100%" alt="Languages by share of code"></picture>
