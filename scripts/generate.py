@@ -7,6 +7,7 @@ Standard library only.
 """
 import base64
 import datetime as dt
+import hashlib
 import json
 import os
 import pathlib
@@ -328,9 +329,13 @@ def timetable(days, total, accent, P):
 START, END = "<!--metro:start-->", "<!--metro:end-->"
 
 
+def src(name):
+    return f"assets/{next(ASSETS.glob(f'{name}.*.svg')).name}"
+
+
 def pic(name, alt, width="100%"):
-    return (f'<picture><source media="(prefers-color-scheme: light)" srcset="assets/{name}-light.svg">'
-            f'<img src="assets/{name}-dark.svg" width="{width}" alt="{escape(alt, {chr(34): "&quot;"})}"></picture>')
+    return (f'<picture><source media="(prefers-color-scheme: light)" srcset="{src(f"{name}-light")}">'
+            f'<img src="{src(f"{name}-dark")}" width="{width}" alt="{escape(alt, {chr(34): "&quot;"})}"></picture>')
 
 
 def readme_block(user, stations):
@@ -399,7 +404,7 @@ def main():
     latest = max(repos, key=last_human_commit)["name"] if repos else ""
 
     ASSETS.mkdir(exist_ok=True)
-    for old in ASSETS.glob("station-*.svg"):
+    for old in ASSETS.glob("*.svg"):
         old.unlink()
     for mode, P in THEMES.items():
         out = {"metro": metro(user, lines, P),
@@ -409,7 +414,9 @@ def main():
         for i, r in enumerate(stations, 1):
             out[f"station-{i}"] = station(i, r, P)
         for name, content in out.items():
-            (ASSETS / f"{name}-{mode}.svg").write_text(content, encoding="utf-8")
+            # the hash gives a changed card a new address, so browsers can't show a cached old one
+            digest = hashlib.sha256(content.encode()).hexdigest()[:8]
+            (ASSETS / f"{name}-{mode}.{digest}.svg").write_text(content, encoding="utf-8")
 
     block = readme_block(user, stations)
     path = ROOT / "README.md"

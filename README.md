@@ -1,22 +1,22 @@
 <!--metro:start-->
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/metro-light.svg"><img src="assets/metro-dark.svg" width="100%" alt="Lionael Surya's repositories as a metro map, one line per language"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/metro-light.ff67fc12.svg"><img src="assets/metro-dark.e7aa246f.svg" width="100%" alt="Lionael Surya's repositories as a metro map, one line per language"></picture>
 
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/interchange-light.svg"><img src="assets/interchange-dark.svg" width="100%" alt="Lionael Surya"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/interchange-light.5cae4d82.svg"><img src="assets/interchange-dark.267b2b0f.svg" width="100%" alt="Lionael Surya"></picture>
 
 <p>
-<a href="https://github.com/suryalionael/co-op-radar-canada"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-1-light.svg"><img src="assets/station-1-dark.svg" width="49.5%" alt="co-op-radar-canada"></picture></a>
-<a href="https://github.com/suryalionael/ttc-delay-pulse"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-2-light.svg"><img src="assets/station-2-dark.svg" width="49.5%" alt="ttc-delay-pulse"></picture></a>
+<a href="https://github.com/suryalionael/co-op-radar-canada"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-1-light.7608935a.svg"><img src="assets/station-1-dark.0a8137a5.svg" width="49.5%" alt="co-op-radar-canada"></picture></a>
+<a href="https://github.com/suryalionael/ttc-delay-pulse"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-2-light.55e27e9b.svg"><img src="assets/station-2-dark.040fe01e.svg" width="49.5%" alt="ttc-delay-pulse"></picture></a>
 <br>
-<a href="https://github.com/suryalionael/idx-stock-scanner-agent"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-3-light.svg"><img src="assets/station-3-dark.svg" width="49.5%" alt="idx-stock-scanner-agent"></picture></a>
-<a href="https://github.com/suryalionael/fraudlens"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-4-light.svg"><img src="assets/station-4-dark.svg" width="49.5%" alt="fraudlens"></picture></a>
+<a href="https://github.com/suryalionael/idx-stock-scanner-agent"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-3-light.fcda8da5.svg"><img src="assets/station-3-dark.425c6321.svg" width="49.5%" alt="idx-stock-scanner-agent"></picture></a>
+<a href="https://github.com/suryalionael/fraudlens"><picture><source media="(prefers-color-scheme: light)" srcset="assets/station-4-light.c5e7e281.svg"><img src="assets/station-4-dark.0fe5503d.svg" width="49.5%" alt="fraudlens"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/lines-light.svg"><img src="assets/lines-dark.svg" width="100%" alt="Languages by share of code"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/lines-light.b55948b2.svg"><img src="assets/lines-dark.f794a4b6.svg" width="100%" alt="Languages by share of code"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/timetable-light.svg"><img src="assets/timetable-dark.svg" width="100%" alt="Contribution timetable for the last 26 weeks"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/timetable-light.6ca54c4b.svg"><img src="assets/timetable-dark.1d5008ac.svg" width="100%" alt="Contribution timetable for the last 26 weeks"></picture>
 
 <!--metro:end-->
 
