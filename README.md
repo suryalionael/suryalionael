@@ -1,6 +1,6 @@
 <!--metro:start-->
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/metro-light.ff67fc12.svg"><img src="assets/metro-dark.e7aa246f.svg" width="100%" alt="Lionael Surya's repositories as a metro map, one line per language"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/metro-light.c2f1c316.svg"><img src="assets/metro-dark.52d6a9df.svg" width="100%" alt="Lionael Surya's repositories as a metro map, one line per language"></picture>
 
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
 
@@ -16,7 +16,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/lines-light.b55948b2.svg"><img src="assets/lines-dark.f794a4b6.svg" width="100%" alt="Languages by share of code"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/timetable-light.3651c278.svg"><img src="assets/timetable-dark.42bc8e13.svg" width="100%" alt="Contribution timetable for the last 26 weeks"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/timetable-light.2d92c091.svg"><img src="assets/timetable-dark.94dd16a1.svg" width="100%" alt="Contribution timetable for the last 26 weeks"></picture>
 
 <!--metro:end-->
 
